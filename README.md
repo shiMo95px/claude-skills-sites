@@ -27,7 +27,7 @@ Les skills s'appellent entre elles au bon moment : `creation-site` charge `seo-m
 ## Installation
 
 ```bash
-git clone https://github.com/<compte>/claude-skills-sites.git
+git clone https://github.com/shiMo95px/claude-skills-sites.git
 cd claude-skills-sites
 ./install.sh            # copie les skills dans ~/.claude/skills/
 ```
