@@ -1,0 +1,99 @@
+{
+  "_doc": "Règles dures de la skill guide. Modifiable sans toucher au code. Le vérificateur scripts/check-guide.mjs les applique toutes.",
+  "voice": {
+    "person": "<Prénom Nom>, <métier> à <ville> (<département>) : <offres principales>.",
+    "audience": "Artisans, indépendants, TPE, PME, associations. Doit être compris par un plombier ou une RH, sans jargon.",
+    "rules": [
+      "Vouvoiement.",
+      "Phrases courtes. Un paragraphe = une idée, 2 à 4 phrases.",
+      "Concret : exemples de la vie d'un artisan ou d'une petite entreprise, présentés comme des exemples.",
+      "Aucun chiffre, client, résultat ou citation inventé. Chaque chiffre vient d'une source primaire listée dans sources.",
+      "Les cas réels de l'entreprise ne sont cités que s'ils existent dans content/cases.ts, avec les chiffres qui y figurent.",
+      "Pas de promesse de résultat (classement, chiffre d'affaires).",
+      "Peu de listes : la prose d'abord. Pas d'émoji."
+    ]
+  },
+  "banned_phrases": [
+    "imaginez",
+    "concrètement",
+    "en conclusion",
+    "en résumé",
+    "il est important de noter",
+    "dans un monde",
+    "à l'ère du",
+    "à l’ère du",
+    "n'hésitez pas",
+    "n’hésitez pas",
+    "plongeons",
+    "découvrez comment",
+    "véritable levier",
+    "game changer",
+    "booster",
+    "incontournable",
+    "en somme",
+    "force est de constater",
+    "il convient de",
+    "par ailleurs, il",
+    "que vous soyez",
+    "sans plus attendre",
+    "le saviez-vous",
+    "dans cet article",
+    "nous allons voir",
+    "révolutionner",
+    "véritable atout",
+    "boostez",
+    "optimisez votre"
+  ],
+  "banned_chars": [
+    "—"
+  ],
+  "limits": {
+    "title_max": 60,
+    "description_min": 110,
+    "description_max": 165,
+    "answer_words_min": 40,
+    "answer_words_max": 60,
+    "words_min": 1200,
+    "words_max": 2500,
+    "h2_min": 4,
+    "h2_max": 9,
+    "faq_min": 4,
+    "faq_max": 8,
+    "internal_links_min": 3,
+    "internal_links_max": 5,
+    "external_links_min": 1,
+    "external_links_max": 3,
+    "density_max_pct": 2,
+    "small_number_free": 10
+  },
+  "cadence": {
+    "per_week_max": 2,
+    "days": [
+      "mardi",
+      "vendredi"
+    ]
+  },
+  "source_domains": [
+    "gouv.fr",
+    "service-public.fr",
+    "justice.fr",
+    "urssaf.fr",
+    "insee.fr",
+    "banque-france.fr",
+    "cnil.fr",
+    "bpifrance-creation.fr",
+    "cci.fr",
+    "europa.eu",
+    "support.google.com",
+    "business.google.com",
+    "developers.google.com",
+    "docs.n8n.io",
+    "n8n.io",
+    "make.com",
+    "zapier.com",
+    "wordpress.org",
+    "stripe.com",
+    "smartlead.ai"
+  ],
+  "_doc_sources": "Domaines acceptés comme sources par scripts/guide-auto.mjs (sous-domaines compris). Une page qui refuse les robots est écartée automatiquement."
+}

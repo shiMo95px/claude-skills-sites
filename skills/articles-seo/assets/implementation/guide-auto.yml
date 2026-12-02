@@ -1,0 +1,85 @@
+# Rédaction et mise en ligne automatiques des guides : mardi et vendredi à 9 h (heure de Paris en hiver).
+# scripts/guide-auto.mjs écrit le guide (DeepSeek via OpenRouter, sources officielles téléchargées, faits vérifiés),
+# scripts/check-guide.mjs le bloque s'il ne respecte pas les règles. Bloqué = rien n'est publié, la raison est
+# notée dans content/guides/calendrier.json (visible dans le bloc « Mon site » de l'outil).
+name: Guide automatique
+
+on:
+  schedule:
+    - cron: '0 8 * * 2,5'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Ignorer la limite de 2 guides par semaine'
+        type: boolean
+        default: false
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      VERCEL_ORG_ID: team_BYSxPEN3srnExsheNPYfypZO
+      VERCEL_PROJECT_ID: prj_iS7UvaAAdzQ4vvuqhYi9Ax1j18me
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+
+      - name: Écrire le guide
+        id: write
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          FLAGS=""
+          if [ "$FORCE" = "true" ]; then FLAGS="--force"; fi
+          node scripts/guide-auto.mjs $FLAGS | tee result.txt
+          STATUS=$(grep '^RESULT=' result.txt | sed 's/^RESULT=//' | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).status))')
+          echo "status=$STATUS" >> "$GITHUB_OUTPUT"
+
+      - name: Vérifier le site (construction)
+        if: steps.write.outputs.status == 'published'
+        run: |
+          for f in content/guides/articles/*.json; do node scripts/check-guide.mjs "$f" > /dev/null; done
+          npx next build
+
+      - name: Enregistrer dans le dépôt
+        if: steps.write.outputs.status == 'published' || steps.write.outputs.status == 'blocked'
+        run: |
+          git config user.name "guides automatiques"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/guides
+          git commit -m "Guide automatique : $(grep '^RESULT=' result.txt | sed 's/^RESULT=//')" || exit 0
+          git push
+
+      - name: Dépendances de production sans faille connue (bloquant)
+        if: steps.write.outputs.status == 'published'
+        run: npm audit --omit=dev --audit-level=high
+      - name: Mettre en ligne
+        if: steps.write.outputs.status == 'published'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          rm -rf .git .next
+          npx --yes vercel@68.2.0 pull --yes --environment=production --token="$VERCEL_TOKEN"
+          npx --yes vercel@68.2.0 build --prod --token="$VERCEL_TOKEN"
+          npx --yes vercel@68.2.0 deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+
+      - name: Signaler le guide à Bing (IndexNow)
+        if: steps.write.outputs.status == 'published'
+        env:
+          SITE_HOST: ${{ vars.SITE_HOST }}  # variable du dépôt : domaine du site, sans https://
+        run: |
+          SLUG=$(grep '^RESULT=' result.txt | sed 's/^RESULT=//' | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).slug))')
+          sleep 20
+          node scripts/indexnow.mjs "https://$SITE_HOST/guides/$SLUG" "https://$SITE_HOST/guides" || true

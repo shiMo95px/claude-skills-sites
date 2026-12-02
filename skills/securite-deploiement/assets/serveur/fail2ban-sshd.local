@@ -1,0 +1,15 @@
+# 02/12/2026 : 5 échecs en 10 min, bannissement 1 h ; récidive (5 bannissements en 1 jour) : 1 semaine.
+[sshd]
+enabled = true
+backend = systemd
+maxretry = 5
+findtime = 10m
+bantime = 1h
+
+[recidive]
+enabled = true
+backend = auto
+logpath = /var/log/fail2ban.log
+bantime = 1w
+findtime = 1d
+maxretry = 5

@@ -1,0 +1,126 @@
+{
+  "slug": "relance-facture-impayee",
+  "title": "Relance facture impayée : étapes, modèles et délais",
+  "description": "Relance facture impayée : quand relancer, quoi écrire, la mise en demeure, les frais de 40 € et les recours si rien ne bouge. Modèles prêts à copier.",
+  "keyword": "relance facture impayée",
+  "cluster": [
+    "mail de relance facture",
+    "lettre de relance",
+    "mise en demeure",
+    "pénalités de retard",
+    "frais de recouvrement",
+    "relance de paiement"
+  ],
+  "service": "/automatisation/devis-factures-relances",
+  "kicker": "Guide · Factures et relances",
+  "h1": "Relance d’une facture impayée : la méthode pas à pas",
+  "answer": "Une relance de facture impayée se fait par paliers : un rappel courtois juste après l’échéance, une relance plus ferme qui rappelle les pénalités, puis une mise en demeure par lettre recommandée. Si le client ne paie toujours pas, il reste la procédure des petites créances ou l’injonction de payer.",
+  "sections": [
+    {
+      "h2": "Avant de relancer : la facture est-elle vraiment en retard ?",
+      "p": [
+        "Une facture n’est en retard qu’une fois son délai de paiement dépassé. Avec un particulier, le paiement est en principe dû tout de suite, au comptant. Entre professionnels, la règle par défaut est de 30 jours après la livraison ou la prestation, sauf si vous avez convenu d’autre chose : 45 jours fin de mois ou 60 jours après la date de la facture au maximum, en dehors de quelques secteurs qui ont leurs propres délais. Le détail est sur la [fiche officielle des délais de paiement](https://entreprendre.service-public.fr/vosdroits/F23211).",
+        "Vérifiez aussi que la facture est complète et qu’elle est bien arrivée chez la bonne personne. Une partie des retards vient d’une facture envoyée à une adresse que personne ne lit, ou d’un bon de commande manquant côté client. Un coup de fil règle souvent la question avant même la première relance."
+      ]
+    },
+    {
+      "h2": "La première relance : un rappel simple et courtois",
+      "p": [
+        "La plupart des retards sont des oublis ou une gêne passagère. Le premier mail de relance de facture part donc du principe que le client va payer : ton neutre, aucun reproche, toutes les informations pour régler en une minute.",
+        "Par exemple : « Bonjour Madame Martin, sauf erreur de notre part, la facture n° [numéro] du [date], d’un montant de [montant] TTC, arrivée à échéance le [date], n’a pas encore été réglée. Vous la trouverez en pièce jointe avec nos coordonnées bancaires. Si le paiement est déjà parti, merci de ne pas tenir compte de ce message. »",
+        "Joignez toujours la facture et le moyen de payer. Un lien de paiement en ligne accélère nettement les choses : le client paie depuis son téléphone, sans chercher votre RIB."
+      ]
+    },
+    {
+      "h2": "La deuxième relance : plus ferme, avec les pénalités",
+      "p": [
+        "Si rien ne bouge, la deuxième relance de paiement devient plus directe. Appelez d’abord : on obtient souvent une date de paiement au téléphone, et vous apprenez s’il y a un problème. Confirmez ensuite par écrit ce qui a été dit.",
+        "Entre professionnels, rappelez ce que prévoient vos conditions de vente. Les pénalités de retard courent à partir du lendemain de l’échéance, à un taux qui ne peut pas être inférieur à trois fois le taux d’intérêt légal, soit 8,25 % selon la fiche officielle. S’y ajoute une indemnité forfaitaire de 40 € pour frais de recouvrement. Ces deux montants ne concernent que les clients professionnels, et ils doivent figurer sur vos factures et vos conditions générales de vente.",
+        "Si le client conteste la facture (travail jugé incomplet, désaccord sur le prix), arrêtez les relances et réglez le différend d’abord. Relancer un client mécontent ne fait que durcir la situation."
+      ]
+    },
+    {
+      "h2": "La mise en demeure : la dernière étape amiable",
+      "p": [
+        "Quand les relances restent sans réponse, inutile d’en envoyer d’autres : passez à l’étape suivante. C’est une lettre recommandée avec accusé de réception, rédigée de façon claire et formelle, qui demande le paiement sous un délai précis. Elle peut aussi être faite par un commissaire de justice, ce qui marque davantage le client, mais a un coût.",
+        "La lettre indique le numéro et la date de la facture, le montant dû, les relances déjà faites, les pénalités et l’indemnité de 40 € si le client est un professionnel, le délai accordé pour payer et ce que vous ferez ensuite. Gardez une copie de cette lettre de relance formelle et l’accusé de réception : ils serviront si vous allez plus loin. La [fiche de justice.fr sur le recouvrement amiable](https://www.justice.fr/fiche/recouvrement-amiable-relance-mise-demeure-payer) détaille les formes possibles."
+      ]
+    },
+    {
+      "h2": "Si le client ne paie toujours pas",
+      "p": [
+        "Pour une somme qui ne dépasse pas 5 000 €, la procédure simplifiée de recouvrement des petites créances est souvent la plus simple. Un commissaire de justice invite le client à participer, et celui-ci a un mois pour accepter. Les frais de dépôt sont de 14,92 € TTC, puis 29,76 € TTC pour le titre exécutoire si le client accepte. Tout est expliqué sur [la fiche des petites créances](https://www.justice.fr/fiche/recouvrement-amiable-procedure-simplifiee-recouvrement-petites-creances).",
+        "Si le client refuse, ou au-delà de ce montant, il reste l’injonction de payer devant le tribunal : le juge décide sur pièces, à partir de la facture, du bon de commande ou du devis signé, et de votre lettre recommandée. D’où l’intérêt de garder une trace écrite à chaque étape."
+      ]
+    },
+    {
+      "h2": "Un exemple de calendrier de relance",
+      "p": [
+        "Il n’existe pas de calendrier imposé par la loi. Voici un rythme qui convient à beaucoup de petites entreprises, à adapter à vos clients et à vos montants :"
+      ],
+      "list": [
+        "quelques jours avant l’échéance : un rappel aimable, surtout pour un nouveau client ;",
+        "le lendemain de l’échéance : la première relance par e-mail, facture et lien de paiement joints ;",
+        "une semaine plus tard : un appel, puis la deuxième relance écrite qui rappelle les pénalités ;",
+        "deux à trois semaines après l’échéance : la lettre recommandée de mise en demeure ;",
+        "à l’expiration du délai accordé dans cette lettre : petites créances ou injonction de payer."
+      ]
+    },
+    {
+      "h2": "Automatiser les relances sans perdre le lien",
+      "p": [
+        "Relancer demande surtout de la régularité, et c’est ce qui manque quand on passe ses journées sur les chantiers ou avec les clients. Un outil peut s’en charger : il repère les factures échues, envoie le bon message au bon moment avec la facture et le lien de paiement, et s’arrête dès que le paiement arrive. Vous gardez la main sur les cas sensibles : le client fâché, le litige, la lettre recommandée.",
+        "C’est ce que je mets en place dans [l’automatisation des devis, factures et relances](/automatisation/devis-factures-relances), en reliant votre logiciel de facturation, votre messagerie et votre banque avec des outils comme [n8n ou Make](/automatisation/n8n-make). Pour une vue d’ensemble de ce qui peut être automatisé dans une petite entreprise, voir la page [automatisation des processus](/automatisation)."
+      ]
+    },
+    {
+      "h2": "Réduire les impayés dès la facture",
+      "p": [
+        "Les meilleures relances sont celles qu’on n’a pas à envoyer. Quelques réflexes limitent les retards : un devis signé avant de commencer, un acompte pour les montants importants, une facture envoyée le jour même de la fin du travail, avec le délai de paiement, les pénalités et l’indemnité de 40 € bien visibles quand le client est un professionnel.",
+        "Proposer le paiement en ligne aide aussi beaucoup, en particulier avec les particuliers. Un site qui permet de [réserver et payer en ligne](/creation-site-internet/reservation-paiement) supprime une bonne partie des oublis, puisque le paiement se fait au moment de la commande."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Combien de relances avant la mise en demeure ?",
+      "a": "Aucun nombre n’est imposé. En pratique, une ou deux relances (un e-mail, puis un appel confirmé par écrit) suffisent. Si elles restent sans réponse, la fiche officielle conseille de passer directement à l’envoi d’une lettre recommandée plutôt que de multiplier les rappels."
+    },
+    {
+      "q": "La relance est-elle obligatoire avant d’aller en justice ?",
+      "a": "Non. Ni la relance ni, sauf cas particuliers, la mise en demeure ne sont obligatoires. Elles restent fortement conseillées : elles règlent la plupart des retards et constituent des preuves utiles si le dossier va devant le juge."
+    },
+    {
+      "q": "Quels frais peut-on réclamer à un client professionnel qui paie en retard ?",
+      "a": "Des pénalités de retard calculées pour chaque jour de retard, à un taux d’au moins trois fois le taux d’intérêt légal, et une indemnité forfaitaire de 40 € pour frais de recouvrement. Ces mentions doivent figurer sur la facture et dans les conditions générales de vente."
+    },
+    {
+      "q": "Peut-on relancer un particulier de la même façon ?",
+      "a": "Les étapes sont les mêmes : rappel courtois, relance, mise en demeure. En revanche, l’indemnité de 40 € ne s’applique qu’aux clients professionnels. Avec un particulier, gardez un ton particulièrement mesuré et proposez si besoin un paiement en plusieurs fois."
+    },
+    {
+      "q": "Que faire si le client conteste la facture ?",
+      "a": "Suspendez les relances et cherchez d’abord une solution au désaccord : explication, geste commercial, reprise du travail. Relancer un client qui conteste n’aboutit pas, et un juge examinera de toute façon le fond du litige."
+    },
+    {
+      "q": "Les relances de factures peuvent-elles être automatisées ?",
+      "a": "Oui, pour tout ce qui est répétitif : repérer les factures échues, envoyer les rappels avec la facture et le lien de paiement, arrêter dès que le paiement arrive. La lettre recommandée et les cas de litige restent traités par vous."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Entreprendre Service Public : délais de paiement entre professionnels et pénalités de retard",
+      "url": "https://entreprendre.service-public.fr/vosdroits/F23211"
+    },
+    {
+      "label": "Justice.fr : recouvrement amiable, relance et mise en demeure de payer",
+      "url": "https://www.justice.fr/fiche/recouvrement-amiable-relance-mise-demeure-payer"
+    },
+    {
+      "label": "Justice.fr : procédure simplifiée de recouvrement des petites créances",
+      "url": "https://www.justice.fr/fiche/recouvrement-amiable-procedure-simplifiee-recouvrement-petites-creances"
+    }
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02"
+}
